@@ -1,0 +1,27 @@
+# data (download separately, see README)
+data/
+
+# runtime outputs and trained weights
+results/
+artifacts/
+*.jsonl
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+checkpoint-*/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# os / editor
+.DS_Store
+
+# generated figures
+figs/
+*.pdf
+*.png

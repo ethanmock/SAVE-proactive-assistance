@@ -1,0 +1,13 @@
+# Python 3.11
+# Pipeline (CPU-only): build decision points from each domain's predictor ->
+#                      learn/evaluate the SAVE-H decision layer -> aggregate tables/figures
+
+scikit-learn>=1.4
+scipy>=1.13
+numpy>=1.26
+matplotlib>=3.8
+pyarrow>=15.0      # AndroidControl parquet shards
+
+# Note: the FingerTip upstream predictor (a LoRA-fine-tuned LLM actor) is not shipped
+# here; the FingerTip decision layer consumes its output files (see README). The whole
+# released pipeline is CPU-only and needs no GPU / model-inference dependencies.
